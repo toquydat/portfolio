@@ -1,0 +1,59 @@
+/* Skip link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: black;
+    color: white;
+    padding: 8px;
+  }
+  
+  .skip-link:focus {
+    top: 0;
+  }
+  
+  /* NAV */
+  nav {
+    display: inline-block;
+    width: 80%;
+    background: #ddd;
+    padding: 10px;
+  }
+  
+  /* COMMENT li (theo yêu cầu) */
+  /* li {
+    display: inline;
+  } */
+  
+  /* Chỉ ảnh trong nav */
+  nav img {
+    width: 10%;
+  }
+  
+  /* GRID */
+  .grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-around;
+    align-items: center;
+    row-gap: 20px;
+  }
+  
+  /* Chỉ ảnh trong grid */
+  .grid img {
+    width: 100%;
+  }
+  
+  /* FLEX */
+  .flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+  }
+  
+  .flex div {
+    background: lightblue;
+    padding: 20px;
+    margin: 10px;
+  }
